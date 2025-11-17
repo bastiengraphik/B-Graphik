@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>B-GRAPHIK – Studio de création graphique à Rennes | Affiches, Logos, Bannières</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="B-Graphik, studio de création graphique indépendant à Rennes. Affiches, logos, bannières, chartes graphiques, visuels web. Créations numériques prêtes à imprimer. -50% pour les associations."
+  />
+  <meta name="keywords" content="graphiste Rennes, création graphique, affiches événementielles, logos, bannières réseaux sociaux, charte graphique, studio graphique indépendant, design graphique Bretagne" />
+  <meta name="author" content="B-Graphik - Sébastien" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://b-graphik.fr/" />
+  <meta property="og:title" content="B-GRAPHIK – Studio de création graphique à Rennes" />
+  <meta property="og:description" content="Studio de création graphique indépendant à Rennes. Affiches, logos, bannières, chartes graphiques. -50% pour les associations." />
+  <meta property="og:image" content="https://b-graphik.fr/logobgraphik.png" />
+  <meta property="og:locale" content="fr_FR" />
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="B-GRAPHIK – Studio de création graphique à Rennes" />
+  <meta name="twitter:description" content="Studio de création graphique indépendant à Rennes. Affiches, logos, bannières, chartes graphiques." />
+  <meta name="twitter:image" content="https://b-graphik.fr/logobgraphik.png" />
+  
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "B-GRAPHIK",
+    "description": "Studio de création graphique indépendant à Rennes",
+    "url": "https://b-graphik.fr",
+    "logo": "https://b-graphik.fr/logobgraphik.png",
+    "image": "https://b-graphik.fr/logobgraphik.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rennes",
+      "addressRegion": "Bretagne",
+      "addressCountry": "FR"
+    },
+    "email": "contact@b-graphik.fr",
+    "priceRange": "€€",
+    "areaServed": {
+      "@type": "City",
+      "name": "Rennes"
+    },
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61576876091732",
+      "https://www.instagram.com/bastien_graphik/"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      /* Charte graphique basée sur le logo */
+      --bg-cream: #faf8f3;
+      --bg-cream-alt: #f5f3ed;
+      --navy-blue: #1a2b4a;
+      --coral-pink: #ff6b7a;
+      --orange: #ff8c42;
+      --teal: #4ecdc4;
+      --text-main: #1a2b4a;
+      --text-muted: #5a6b7c;
+      --text-light: #8a9ba8;
+      --border-subtle: rgba(26, 43, 74, 0.15);
+      --shadow-soft: 0 10px 30px rgba(26, 43, 74, 0.12);
+      --shadow-medium: 0 15px 40px rgba(26, 43, 74, 0.18);
+      --shadow-strong: 0 20px 50px rgba(26, 43, 74, 0.25);
+      --radius-xl: 20px;
+      --radius-xxl: 28px;
+      --transition-fast: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-medium: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      --max-width: 1100px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes gradientShift {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    html, body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg-cream);
+      background-image: 
+        radial-gradient(circle at 20% 30%, rgba(255, 107, 122, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(78, 205, 196, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(255, 140, 66, 0.05) 0%, transparent 50%);
+      color: var(--text-main);
+      scroll-behavior: smooth;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    body {
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 4.5rem 0;
+    }
+
+    @media (min-width: 900px) {
+      section {
+        padding: 5.5rem 0;
+      }
+    }
+
+    /* Header / Nav */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(20px) saturate(180%);
+      background: rgba(250, 248, 243, 0.85);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: all var(--transition-medium);
+      box-shadow: 0 2px 20px rgba(26, 43, 74, 0.05);
+    }
+
+    .header.scrolled {
+      background: rgba(250, 248, 243, 0.95);
+      box-shadow: 0 4px 30px rgba(26, 43, 74, 0.1);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-mark {
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition-medium);
+      animation: fadeInUp 0.8s ease-out 0.2s both;
+    }
+
+    .logo-mark:hover {
+      transform: scale(1.05) rotate(2deg);
+    }
+
+    .logo-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 12px rgba(26, 43, 74, 0.2));
+      transition: filter var(--transition-medium);
+    }
+
+    .logo-mark:hover img {
+      filter: drop-shadow(0 6px 18px rgba(26, 43, 74, 0.3));
+    }
+
+    .logo-text-main {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.1em;
+      color: var(--navy-blue);
+      animation: fadeInUp 0.8s ease-out 0.3s both;
+    }
+
+    .logo-text-sub {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      animation: fadeInUp 0.8s ease-out 0.4s both;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 0.2rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0;
+      background: linear-gradient(to right, var(--coral-pink), var(--orange), var(--teal));
+      background-size: 200% 100%;
+      transition: width var(--transition-medium);
+      animation: gradientShift 3s ease infinite;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn-ghost {
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.6);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-ghost span {
+      font-size: 0.95rem;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--coral-pink);
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(255, 107, 122, 0.2);
+    }
+
+    .nav-toggle {
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      font-size: 1.45rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-mobile {
+      display: none;
+      flex-direction: column;
+      gap: 0.7rem;
+      padding: 0 0 0.9rem 0;
+      font-size: 0.95rem;
+    }
+
+    .nav-mobile a {
+      color: var(--text-muted);
+    }
+
+    .nav-mobile a:hover {
+      color: var(--accent);
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .nav-toggle,
+      .nav-mobile {
+        display: none;
+      }
+    }
+
+    /* Buttons */
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: linear-gradient(135deg, var(--coral-pink) 0%, var(--orange) 50%, var(--teal) 100%);
+      background-size: 200% 200%;
+      box-shadow: 0 8px 24px rgba(255, 107, 122, 0.35);
+      color: white;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all var(--transition-medium);
+      animation: gradientShift 4s ease infinite;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: left 0.5s;
+    }
+
+    .btn-primary:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary span {
+      font-size: 1.1rem;
+      transition: transform var(--transition-fast);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 32px rgba(255, 107, 122, 0.45);
+    }
+
+    .btn-primary:hover span {
+      transform: translateX(4px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.3rem;
+      border-radius: 999px;
+      border: 2px solid var(--navy-blue);
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--navy-blue);
+      font-size: 0.9rem;
+      gap: 0.4rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(78, 205, 196, 0.25);
+    }
+
+    /* Hero */
+
+    .hero {
+      padding-top: 3rem;
+      padding-bottom: 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 2.5rem;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+      }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+        align-items: start;
+        gap: 3rem;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.7);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      animation: fadeInUp 0.8s ease-out 0.5s both;
+      backdrop-filter: blur(10px);
+      transition: all var(--transition-medium);
+    }
+
+    .hero-badge:hover {
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(26, 43, 74, 0.1);
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--coral-pink);
+      box-shadow: 0 0 0 4px rgba(255, 107, 122, 0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .promo-asso {
+      margin: 1.5rem 0;
+      animation: fadeInUp 0.8s ease-out 0.6s both;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .promo-asso-container {
+      position: relative;
+      display: inline-block;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(255, 107, 122, 0.3);
+      transition: all var(--transition-medium);
+      max-width: 50%;
+    }
+
+    .promo-asso-container:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 15px 40px rgba(255, 107, 122, 0.4);
+    }
+
+    .promo-asso-container img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius-xl);
+    }
+
+    @media (min-width: 900px) {
+      .promo-asso {
+        margin: 2rem 0;
+      }
+    }
+
+    .hero-title {
+      font-size: 2.1rem;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+      letter-spacing: -0.03em;
+      animation: fadeInUp 0.8s ease-out 0.6s both;
+    }
+
+    .hero-title span {
+      background: linear-gradient(135deg, var(--coral-pink) 0%, var(--orange) 50%, var(--teal) 100%);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradientShift 5s ease infinite;
+    }
+
+    @media (min-width: 900px) {
+      .hero-title {
+        font-size: 2.6rem;
+      }
+    }
+
+    .hero-text {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 32rem;
+      margin-bottom: 1.6rem;
+      animation: fadeInUp 0.8s ease-out 0.7s both;
+    }
+
+    .hero-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding: 0.7rem 0.9rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.6);
+      border: 1px dashed var(--border-subtle);
+      max-width: 30rem;
+      margin-top: 1.1rem;
+      animation: fadeInUp 0.8s ease-out 0.9s both;
+      backdrop-filter: blur(10px);
+      transition: all var(--transition-medium);
+    }
+
+    .hero-note:hover {
+      background: rgba(255, 255, 255, 0.8);
+      border-color: var(--teal);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(26, 43, 74, 0.1);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .hero-side {
+      border-radius: var(--radius-xxl);
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.7);
+      padding: 1.4rem 1.4rem 1.7rem;
+      box-shadow: var(--shadow-medium);
+      position: relative;
+      overflow: hidden;
+      animation: fadeInUp 0.8s ease-out 0.8s both;
+      backdrop-filter: blur(10px);
+      transition: all var(--transition-medium);
+      margin-top: 2.5rem;
+    }
+
+    .hero-side:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-strong);
+      background: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-pill {
+      position: absolute;
+      inset: auto -30%;
+      top: -160px;
+      height: 220px;
+      background: radial-gradient(circle at 50% 0, rgba(255, 107, 122, 0.15), transparent 65%);
+      pointer-events: none;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .hero-side-title {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-side-main {
+      font-size: 1.05rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-side-main span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .hero-side-list {
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: grid;
+      gap: 0.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-side-list li::before {
+      content: "• ";
+      color: var(--coral-pink);
+      font-weight: bold;
+    }
+
+    .hero-side-bottom {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    /* Section titles */
+
+    .section-header {
+      margin-bottom: 2.2rem;
+      text-align: left;
+    }
+
+    .section-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.75rem;
+      color: var(--coral-pink);
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-intro {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 34rem;
+    }
+
+    /* Services */
+
+    .section-alt {
+      background: var(--bg-cream-alt);
+      background-image: 
+        radial-gradient(circle at 90% 10%, rgba(255, 107, 122, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 10% 90%, rgba(78, 205, 196, 0.1) 0%, transparent 50%);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      position: relative;
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+    }
+
+    @media (min-width: 780px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .service-card {
+      border-radius: var(--radius-xl);
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--border-subtle);
+      padding: 1rem 1rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      position: relative;
+      overflow: hidden;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--coral-pink), var(--orange), var(--teal));
+      background-size: 200% 100%;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-medium);
+      animation: gradientShift 4s ease infinite;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: var(--shadow-strong);
+      background: rgba(255, 255, 255, 0.95);
+      border-color: var(--teal);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .service-chip {
+      position: absolute;
+      top: 0.9rem;
+      right: 0.9rem;
+      padding: 0.1rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--coral-pink);
+      font-weight: 600;
+      backdrop-filter: blur(10px);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .service-name {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .service-price {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--coral-pink);
+      transition: color var(--transition-fast);
+    }
+
+    .service-card:hover .service-price {
+      color: var(--orange);
+    }
+
+    .service-desc {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .service-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    .services-conditions {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 1.2rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(31, 41, 55, 0.8);
+    }
+
+    .services-conditions ul {
+      list-style: none;
+      margin-top: 0.4rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .services-conditions li::before {
+      content: "— ";
+      color: var(--coral-pink);
+    }
+
+    /* Témoignages */
+
+    .testimonials-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    @media (min-width: 820px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .testimonial-card {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-subtle);
+      padding: 1rem;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      min-height: 100%;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-medium);
+      background: rgba(255, 255, 255, 0.95);
+      border-color: var(--teal);
+    }
+
+    .testimonial-name {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .testimonial-tag {
+      font-size: 0.8rem;
+      color: var(--teal);
+      font-weight: 500;
+    }
+
+    /* À propos */
+
+    .about-layout {
+      display: grid;
+      gap: 1.8rem;
+    }
+
+    @media (min-width: 860px) {
+      .about-layout {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        align-items: start;
+      }
+    }
+
+    .about-block {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-subtle);
+      padding: 1.1rem 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: grid;
+      gap: 0.6rem;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .about-block:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-medium);
+      background: rgba(255, 255, 255, 0.95);
+      border-color: var(--orange);
+    }
+
+    .about-block h3 {
+      font-size: 1rem;
+      color: var(--text-main);
+    }
+
+    .about-list {
+      list-style: none;
+      display: grid;
+      gap: 0.3rem;
+      margin-top: 0.2rem;
+    }
+
+    .about-list li::before {
+      content: "• ";
+      color: var(--coral-pink);
+      font-weight: bold;
+    }
+
+    .about-highlight {
+      background: linear-gradient(135deg, rgba(255, 107, 122, 0.1), rgba(78, 205, 196, 0.1));
+      border-radius: 12px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.86rem;
+      color: var(--text-main);
+      border: 1px solid rgba(78, 205, 196, 0.3);
+      transition: all var(--transition-medium);
+    }
+
+    .about-highlight:hover {
+      background: linear-gradient(135deg, rgba(255, 107, 122, 0.15), rgba(78, 205, 196, 0.15));
+      border-color: var(--teal);
+      transform: translateY(-2px);
+    }
+
+    .about-highlight span {
+      font-weight: 600;
+      color: var(--coral-pink);
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      gap: 1.8rem;
+    }
+
+    @media (min-width: 840px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        align-items: start;
+      }
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-subtle);
+      padding: 1.2rem 1.2rem 1.3rem;
+      display: grid;
+      gap: 0.7rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .contact-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-medium);
+      background: rgba(255, 255, 255, 0.95);
+      border-color: var(--coral-pink);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+    }
+
+    .contact-value a {
+      color: var(--coral-pink);
+      transition: color var(--transition-fast);
+      text-decoration: none;
+    }
+
+    .contact-value a:hover {
+      color: var(--orange);
+      text-decoration: underline;
+    }
+
+    .contact-socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.2rem;
+    }
+
+    .pill-link {
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.7);
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+    }
+
+    .pill-link:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: rgba(255, 255, 255, 0.9);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(78, 205, 196, 0.2);
+    }
+
+    .contact-small {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .contact-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    .contact-cta {
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    /* Formulaire de contact */
+    .contact-form {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-subtle);
+      padding: 1.5rem;
+      backdrop-filter: blur(10px);
+      transition: all var(--transition-medium);
+    }
+
+    .contact-form:hover {
+      background: rgba(255, 255, 255, 0.95);
+      box-shadow: var(--shadow-medium);
+    }
+
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .form-label .required {
+      color: var(--coral-pink);
+      margin-left: 0.2rem;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 2px solid var(--border-subtle);
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--text-main);
+      transition: all var(--transition-fast);
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      background: white;
+      box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.1);
+    }
+
+    .form-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-select {
+      cursor: pointer;
+    }
+
+    .form-error {
+      color: var(--coral-pink);
+      font-size: 0.8rem;
+      margin-top: 0.3rem;
+      display: none;
+    }
+
+    .form-error.show {
+      display: block;
+    }
+
+    .form-success {
+      background: linear-gradient(135deg, rgba(78, 205, 196, 0.1), rgba(255, 107, 122, 0.1));
+      border: 1px solid var(--teal);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1.2rem;
+      color: var(--text-main);
+      display: none;
+    }
+
+    .form-success.show {
+      display: block;
+      animation: fadeInUp 0.5s ease-out;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 0.9rem 1.5rem;
+      background: linear-gradient(135deg, var(--coral-pink) 0%, var(--orange) 50%, var(--teal) 100%);
+      background-size: 200% 200%;
+      color: white;
+      border: none;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all var(--transition-medium);
+      box-shadow: 0 8px 24px rgba(255, 107, 122, 0.35);
+      animation: gradientShift 4s ease infinite;
+    }
+
+    .form-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(255, 107, 122, 0.45);
+    }
+
+    .form-submit:active {
+      transform: translateY(0);
+    }
+
+    .form-submit:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Processus de travail */
+    .process-grid {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .process-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .process-step {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-subtle);
+      padding: 1.5rem;
+      text-align: center;
+      transition: all var(--transition-medium);
+      backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .process-step::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--coral-pink), var(--orange), var(--teal));
+      background-size: 200% 100%;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition-medium);
+      animation: gradientShift 4s ease infinite;
+    }
+
+    .process-step:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-strong);
+      background: rgba(255, 255, 255, 0.95);
+      border-color: var(--teal);
+    }
+
+    .process-step:hover::before {
+      transform: scaleX(1);
+    }
+
+    .process-number {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--coral-pink), var(--orange));
+      color: white;
+      font-weight: 800;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+      box-shadow: 0 4px 12px rgba(255, 107, 122, 0.3);
+      transition: all var(--transition-medium);
+    }
+
+    .process-step:hover .process-number {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 6px 18px rgba(255, 107, 122, 0.4);
+    }
+
+    .process-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .process-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Footer */
+
+    .footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 1.2rem 0 1.4rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: var(--bg-cream-alt);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    @media (min-width: 780px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--coral-pink);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <div class="logo">
+            <div class="logo-mark">
+              <img src="logobgraphik.png" alt="B-GRAPHIK Logo" />
+            </div>
+            <div>
+              <div class="logo-text-main">B-GRAPHIK</div>
+              <div class="logo-text-sub">studio graphique indépendant</div>
+            </div>
+          </div>
+
+          <div class="nav-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#services">Services</a>
+            <a href="#temoignages">Témoignages</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact">Contact</a>
+            <button class="btn-ghost" type="button" onclick="scrollToSection('contact')">
+              <span>●</span> Discutons de votre projet
+            </button>
+          </div>
+
+          <button class="nav-toggle" type="button" aria-label="Menu" onclick="toggleNavMobile()">
+            ☰
+          </button>
+        </nav>
+
+        <div id="nav-mobile" class="nav-mobile">
+          <a href="#accueil" onclick="toggleNavMobile()">Accueil</a>
+          <a href="#services" onclick="toggleNavMobile()">Services</a>
+          <a href="#temoignages" onclick="toggleNavMobile()">Témoignages</a>
+          <a href="#apropos" onclick="toggleNavMobile()">À propos</a>
+          <a href="#contact" onclick="toggleNavMobile()">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="accueil" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-badge">
+              <span class="hero-badge-dot"></span>
+              Studio de création graphique à Rennes
+            </div>
+            <div class="promo-asso">
+              <div class="promo-asso-container">
+                <img src="PromoAsso.gif" alt="Offre spéciale -50% pour les associations" />
+              </div>
+            </div>
+            <p class="hero-note">
+              Pour garantir des tarifs justes et une totale liberté, <strong>B-Graphik fournit exclusivement
+              des créations numériques</strong> (PDF, PNG, JPEG, etc.).<br />
+              Vous imprimez ensuite où vous le souhaitez&nbsp;: imprimeur local, en ligne ou service interne.
+            </p>
+          </div>
+
+          <div>
+            <h1 class="hero-title">
+              Donner vie à vos idées<br />
+              <span>en images claires et efficaces.</span>
+            </h1>
+            <p class="hero-text">
+              Affiches, logos, visuels pour le web ou l'impression&nbsp;: B-Graphik vous accompagne
+              avec une approche simple, humaine et à l'écoute de vos besoins. Des créations sur mesure,
+              sans chichis, pour une communication qui vous ressemble.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn-primary">
+                Discutons de votre projet
+                <span>→</span>
+              </a>
+              <a href="#services" class="btn-secondary">
+                Voir les services
+              </a>
+            </div>
+
+            <aside class="hero-side">
+              <div class="hero-pill"></div>
+              <div class="hero-side-title">B-Graphik en bref</div>
+              <div class="hero-side-main">
+                Studio graphique indépendant basé près de Rennes, au service des
+                <span>associations, indépendants et petites structures.</span>
+              </div>
+              <ul class="hero-side-list">
+                <li>Affiches événementielles, logos, bannières &amp; stories</li>
+                <li>Créations adaptées au web et à l'impression</li>
+                <li>Tarifs transparents, ajustables si besoin</li>
+                <li>-50 % pour les associations sur demande</li>
+              </ul>
+              <div class="hero-side-bottom">
+                <span>« Pas de jargon, pas de pression inutile. Juste du graphisme utile et humain. »</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section-alt">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Services professionnels</div>
+            <h2 class="section-title">Des offres simples, claires et adaptées à vos besoins</h2>
+            <p class="section-intro">
+              Les prestations sont pensées pour les associations, les indépendants et les petites structures.
+              L'objectif&nbsp;: vous livrer un visuel de qualité, rapidement, sans vous ruiner.
+            </p>
+          </header>
+
+          <div class="services-grid">
+            <!-- Forfait communication événementielle -->
+            <article class="service-card">
+              <div class="service-chip">Le plus demandé</div>
+              <div class="service-name">Forfait communication événementielle</div>
+              <div class="service-price">230 €</div>
+              <p class="service-desc">
+                Affiche + bannière + stories&nbsp;: tout ce qu’il vous faut pour communiquer efficacement
+                autour de votre événement, en version web et imprimable.
+              </p>
+              <p class="service-note">
+                Idéal pour soirées, concerts, événements associatifs, manifestations locales…
+              </p>
+            </article>
+
+            <!-- Bannière réseaux sociaux -->
+            <article class="service-card">
+              <div class="service-name">Bannière réseaux sociaux</div>
+              <div class="service-price">80 €</div>
+              <p class="service-desc">
+                Visuel optimisé pour vos réseaux (Facebook, Instagram, X, etc.), adapté aux bons formats
+                pour une diffusion claire et professionnelle.
+              </p>
+              <p class="service-note">
+                Déclinable pour plusieurs plateformes sur demande.
+              </p>
+            </article>
+
+            <!-- Affiche événementielle -->
+            <article class="service-card">
+              <div class="service-name">Affiche événementielle</div>
+              <div class="service-price">120 €</div>
+              <p class="service-desc">
+                Affiche sur mesure pour vos événements&nbsp;: concerts, soirées, rencontres, forums,
+                journées portes ouvertes, etc.
+              </p>
+              <p class="service-note">
+                Livrée en haute définition, prête à imprimer.
+              </p>
+            </article>
+
+            <!-- Logo simple -->
+            <article class="service-card">
+              <div class="service-name">Logo ou identité visuelle simple</div>
+              <div class="service-price">120 €</div>
+              <p class="service-desc">
+                Création d’un logo simple et lisible, pour poser les bases de votre identité visuelle.
+                Idéal pour un premier lancement.
+              </p>
+              <p class="service-note">
+                Fourni en plusieurs formats numériques (PNG, JPEG…).
+              </p>
+            </article>
+
+            <!-- Logo + déclinaisons -->
+            <article class="service-card">
+              <div class="service-name">Logo + déclinaisons</div>
+              <div class="service-price">180 €</div>
+              <p class="service-desc">
+                Logo principal + déclinaisons (version horizontale, verticale, noir &amp; blanc, etc.),
+                pour une utilisation flexible sur tous vos supports.
+              </p>
+              <p class="service-note">
+                Idéal pour les projets qui veulent une base visuelle solide.
+              </p>
+            </article>
+
+            <!-- Pack affiche + bannière -->
+            <article class="service-card">
+              <div class="service-name">Pack affiche + bannière</div>
+              <div class="service-price">180 €</div>
+              <p class="service-desc">
+                Une affiche + une bannière assortie, pour assurer cohérence et impact entre vos supports
+                imprimés et vos visuels web.
+              </p>
+            </article>
+
+            <!-- Pack affiche + bannière + stories -->
+            <article class="service-card">
+              <div class="service-name">Pack affiche + bannière + stories</div>
+              <div class="service-price">230 €</div>
+              <p class="service-desc">
+                Un pack complet pour l’impression et les réseaux&nbsp;: affiche, bannière et visuels
+                stories adaptés.
+              </p>
+            </article>
+
+            <!-- Charte graphique complète -->
+            <article class="service-card">
+              <div class="service-name">Charte graphique complète</div>
+              <div class="service-price">300 €</div>
+              <p class="service-desc">
+                Définition de votre univers graphique&nbsp;: couleurs, typographies, usages du logo,
+                exemples de mise en page… pour une identité cohérente sur tous vos supports.
+              </p>
+            </article>
+
+            <!-- Pack création entreprise -->
+            <article class="service-card">
+              <div class="service-name">Pack création entreprise</div>
+              <div class="service-price">320 €</div>
+              <p class="service-desc">
+                Un pack pensé pour les nouvelles structures&nbsp;: identité visuelle de base et
+                supports essentiels pour bien démarrer.
+              </p>
+              <p class="service-note">
+                Adaptable selon votre projet (association, micro-entreprise, petite structure…).
+              </p>
+            </article>
+          </div>
+
+          <div class="services-conditions">
+            <strong>Conditions générales des prestations</strong>
+            <ul>
+              <li>Livraison sous 3 à 5 jours ouvrés après validation du brief</li>
+              <li>2 retours / modifications inclus</li>
+              <li>Modifications supplémentaires&nbsp;: 30 € / modification</li>
+              <li>Tarifs HT – Auto-entreprise non assujettie à la TVA (article 293B du CGI)</li>
+              <li>Devis personnalisé possible sur simple demande</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESSUS DE TRAVAIL -->
+      <section id="processus">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Comment ça marche</div>
+            <h2 class="section-title">Mon processus de travail</h2>
+            <p class="section-intro">
+              Un processus simple et transparent, de la première prise de contact à la livraison de vos créations.
+              Pas de jargon, pas de complications&nbsp;: juste une collaboration efficace et humaine.
+            </p>
+          </header>
+
+          <div class="process-grid">
+            <div class="process-step">
+              <div class="process-number">1</div>
+              <h3 class="process-title">Prise de contact</h3>
+              <p class="process-desc">
+                Vous me présentez votre projet via le formulaire, par e-mail ou téléphone. On discute de vos besoins,
+                vos contraintes et vos attentes. C'est le moment de poser toutes vos questions&nbsp;!
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-number">2</div>
+              <h3 class="process-title">Brief & Devis</h3>
+              <p class="process-desc">
+                Je vous envoie un devis détaillé et transparent. Une fois validé, je récupère toutes les informations
+                nécessaires (textes, images, couleurs, style souhaité) pour créer votre visuel.
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-number">3</div>
+              <h3 class="process-title">Création & Validation</h3>
+              <p class="process-desc">
+                Je crée votre visuel selon vos besoins. Vous recevez une première version pour validation.
+                Jusqu'à 2 modifications sont incluses pour ajuster les détails jusqu'à ce que ce soit parfait.
+              </p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-number">4</div>
+              <h3 class="process-title">Livraison</h3>
+              <p class="process-desc">
+                Une fois validé, je vous livre vos fichiers numériques (PDF, PNG, JPEG) en haute définition,
+                prêts à imprimer ou à utiliser sur le web. Vous êtes libre de choisir votre imprimeur&nbsp;!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEMOIGNAGES -->
+      <section id="temoignages">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Témoignages</div>
+            <h2 class="section-title">Ils nous font confiance</h2>
+            <p class="section-intro">
+              B-Graphik met sa créativité au service de vos ambitions, qu’il s’agisse d’animations musicales,
+              d’événements associatifs ou de projets solidaires locaux.
+            </p>
+          </header>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-name">AngelEvent Animation</div>
+              <div class="testimonial-tag">Animations musicales &amp; blind tests</div>
+              <p>
+                Animateur / DJ près de Rennes, spécialisé dans les blind tests, karaokés et animations sur mesure.
+                B-Graphik l’accompagne pour proposer des visuels dynamiques et adaptés à ses soirées conviviales
+                et festives.
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-name">Les Amis de la Baie</div>
+              <div class="testimonial-tag">Association – Événements conviviaux</div>
+              <p>
+                Association basée près de la Baie du Mont Saint-Michel, dédiée à l’organisation de soirées à thème
+                et de moments de partage. B-Graphik conçoit des affiches et visuels alignés avec leur esprit de
+                proximité et de convivialité.
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-name">Les DJ animent la Joie</div>
+              <div class="testimonial-tag">Projet associatif solidaire</div>
+              <p>
+                Association née à Betton avec une idée simple&nbsp;: mettre la musique et la fête au service
+                d’une cause solidaire. B-Graphik accompagne la communication visuelle de leurs événements pour
+                soutenir leur engagement.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- A PROPOS -->
+      <section id="apropos">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">À propos</div>
+            <h2 class="section-title">B-Graphik, une histoire de passion et de simplicité</h2>
+            <p class="section-intro">
+              Moi, c’est Sébastien, graphiste indépendant par passion depuis la fin des années 90. Tout a commencé
+              avec un vieux logiciel Microsoft Publisher et une envie de créer, tout simplement.
+            </p>
+          </header>
+
+          <div class="about-layout">
+            <div class="about-block">
+              <h3>Ce que je propose</h3>
+              <p>
+                J’ai appris en autodidacte, en testant, en explorant, en m’amusant. Aujourd’hui, je mets cette passion
+                au service de ceux qui en ont besoin&nbsp;: associations, entreprises, projets personnels…
+              </p>
+              <p>
+                Je crée des affiches, des logos, des visuels web, des bannières, et tout ce qui peut donner à votre
+                communication un style qui vous ressemble. Pas de recette toute faite&nbsp;: je m’adapte à votre besoin,
+                à votre univers et à vos contraintes.
+              </p>
+
+              <h3>Mon approche</h3>
+              <ul class="about-list">
+                <li><strong>L’honnêteté</strong>&nbsp;: je vous dis si quelque chose ne fonctionne pas.</li>
+                <li><strong>La proximité</strong>&nbsp;: même à distance, on peut bien travailler ensemble.</li>
+                <li><strong>L’esprit amical</strong>&nbsp;: pas de jargon, pas de pression inutile.</li>
+              </ul>
+              <p>
+                Je travaille seul, mais je m’implique à 100 %. Et si un projet ne me parle pas, je préfère être franc&nbsp;:
+                la vie est trop courte pour faire des choses qui n’ont pas de sens.
+              </p>
+
+              <div class="about-highlight">
+                <span>Important :</span> B-Graphik exerce exclusivement une activité de prestation de services.
+                Les commandes portent sur la conception graphique et la livraison de fichiers numériques (PDF, PNG, JPEG, etc.).<br />
+                L’impression n’est pas incluse&nbsp;: vous restez libre de choisir votre imprimeur.
+              </div>
+            </div>
+
+            <div class="about-block">
+              <h3>Mon engagement associatif</h3>
+              <p>
+                Je suis très engagé auprès du monde associatif, qui fait souvent un travail formidable, trop peu reconnu.
+              </p>
+              <p>
+                Concrètement, cela se traduit par des tarifs solidaires, des délais humains et un vrai respect
+                de la mission de chaque structure.
+              </p>
+              <p>
+                Ce n’est pas juste du graphisme&nbsp;: c’est aussi une manière d’agir à ma façon, avec mes outils,
+                pour soutenir celles et ceux qui font bouger les choses.
+              </p>
+              <p>
+                B-Graphik, c’est plus qu’un service&nbsp;: c’est une collaboration simple, sincère et créative.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Contact</div>
+            <h2 class="section-title">Contactez B-Graphik dès aujourd’hui</h2>
+            <p class="section-intro">
+              Un projet en tête&nbsp;? Une affiche à créer, un logo à imaginer, une communication d’événement à préparer&nbsp;?
+              Parlons-en simplement.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-row">
+                <div class="contact-label">E-mail</div>
+                <div class="contact-value">
+                  <a href="mailto:contact@b-graphik.fr">contact@b-graphik.fr</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Réseaux sociaux</div>
+                <div class="contact-socials">
+                  <a
+                    class="pill-link"
+                    href="https://www.facebook.com/profile.php?id=61576876091732"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Facebook
+                  </a>
+                  <a
+                    class="pill-link"
+                    href="https://www.instagram.com/bastien_graphik/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Instagram
+                  </a>
+                  <a
+                    class="pill-link"
+                    href="https://wa.me/761915288"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Horaires</div>
+                <div class="contact-small">
+                  Sur rendez-vous, en journée et en soirée, selon vos besoins et les délais de vos projets.
+                </div>
+              </div>
+
+              <p class="contact-note">
+                Un simple e-mail suffit pour lancer la discussion&nbsp;: vous présentez votre projet, votre contexte,
+                vos besoins, et nous voyons ensemble ce qui est le plus adapté.
+              </p>
+            </div>
+
+            <div class="contact-form">
+              <h3 style="font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-main);">Envoyez-moi un message</h3>
+              
+              <form id="contactForm" action="https://formspree.io/f/mrbrrjao" method="POST">
+                <div class="form-success" id="formSuccess">
+                  ✓ Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.
+                </div>
+
+                <div class="form-group">
+                  <label for="name" class="form-label">
+                    Nom complet <span class="required">*</span>
+                  </label>
+                  <input type="text" id="name" name="name" class="form-input" required />
+                  <div class="form-error" id="nameError">Veuillez renseigner votre nom</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">
+                    E-mail <span class="required">*</span>
+                  </label>
+                  <input type="email" id="email" name="email" class="form-input" required />
+                  <div class="form-error" id="emailError">Veuillez renseigner une adresse e-mail valide</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="type" class="form-label">
+                    Vous êtes <span class="required">*</span>
+                  </label>
+                  <select id="type" name="type" class="form-select" required>
+                    <option value="">Sélectionnez...</option>
+                    <option value="association">Association</option>
+                    <option value="entreprise">Entreprise</option>
+                    <option value="independant">Indépendant / Auto-entrepreneur</option>
+                    <option value="particulier">Particulier</option>
+                  </select>
+                  <div class="form-error" id="typeError">Veuillez sélectionner une option</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="project" class="form-label">
+                    Type de projet <span class="required">*</span>
+                  </label>
+                  <select id="project" name="project" class="form-select" required>
+                    <option value="">Sélectionnez...</option>
+                    <option value="affiche">Affiche événementielle</option>
+                    <option value="logo">Logo / Identité visuelle</option>
+                    <option value="banniere">Bannière réseaux sociaux</option>
+                    <option value="pack">Pack communication (affiche + bannière + stories)</option>
+                    <option value="charte">Charte graphique complète</option>
+                    <option value="autre">Autre projet</option>
+                  </select>
+                  <div class="form-error" id="projectError">Veuillez sélectionner un type de projet</div>
+                </div>
+
+                <div class="form-group">
+                  <label for="message" class="form-label">
+                    Décrivez votre projet <span class="required">*</span>
+                  </label>
+                  <textarea 
+                    id="message" 
+                    name="message" 
+                    class="form-textarea" 
+                    placeholder="Décrivez votre projet, vos besoins, vos contraintes (délais, budget, formats souhaités)..."
+                    required
+                  ></textarea>
+                  <div class="form-error" id="messageError">Veuillez décrire votre projet</div>
+                </div>
+
+                <button type="submit" class="form-submit" id="submitBtn">
+                  Envoyer le message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© 2025 B-GRAPHIK – Studio de création graphique indépendant.</div>
+        <div class="footer-links">
+          <a href="cgv.html">CGV</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="rgpd.html">RGPD</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Animation du header au scroll
+    window.addEventListener('scroll', function() {
+      const header = document.querySelector('.header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // Animation au scroll pour les éléments
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Observer les cartes de services
+    document.addEventListener('DOMContentLoaded', function() {
+      const serviceCards = document.querySelectorAll('.service-card');
+      serviceCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.1}s`;
+        observer.observe(card);
+      });
+
+      // Observer les témoignages
+      const testimonialCards = document.querySelectorAll('.testimonial-card');
+      testimonialCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.15}s`;
+        observer.observe(card);
+      });
+
+      // Observer les blocs "À propos"
+      const aboutBlocks = document.querySelectorAll('.about-block');
+      aboutBlocks.forEach((block, index) => {
+        block.style.opacity = '0';
+        block.style.transform = 'translateY(30px)';
+        block.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.2}s`;
+        observer.observe(block);
+      });
+
+      // Observer les cartes de contact
+      const contactCards = document.querySelectorAll('.contact-card');
+      contactCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.2}s`;
+        observer.observe(card);
+      });
+
+      // Observer les étapes du processus
+      const processSteps = document.querySelectorAll('.process-step');
+      processSteps.forEach((step, index) => {
+        step.style.opacity = '0';
+        step.style.transform = 'translateY(30px)';
+        step.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${index * 0.15}s`;
+        observer.observe(step);
+      });
+    });
+
+    function scrollToSection(id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      const y = el.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({ top: y, behavior: "smooth" });
+    }
+
+    function toggleNavMobile() {
+      var nav = document.getElementById("nav-mobile");
+      if (!nav) return;
+      var isVisible = nav.style.display === "flex";
+      nav.style.display = isVisible ? "none" : "flex";
+    }
+
+    // Animation des boutons au hover
+    document.addEventListener('DOMContentLoaded', function() {
+      const buttons = document.querySelectorAll('.btn-primary, .btn-secondary');
+      buttons.forEach(button => {
+        button.addEventListener('mouseenter', function() {
+          this.style.transform = 'translateY(-3px) scale(1.02)';
+        });
+        button.addEventListener('mouseleave', function() {
+          if (this.classList.contains('btn-primary')) {
+            this.style.transform = 'translateY(0) scale(1)';
+          } else {
+            this.style.transform = 'translateY(0)';
+          }
+        });
+      });
+
+      // Validation et gestion du formulaire de contact
+      const contactForm = document.getElementById('contactForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          // Réinitialiser les erreurs
+          document.querySelectorAll('.form-error').forEach(error => {
+            error.classList.remove('show');
+          });
+          
+          // Récupérer les valeurs
+          const name = document.getElementById('name').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const type = document.getElementById('type').value;
+          const project = document.getElementById('project').value;
+          const message = document.getElementById('message').value.trim();
+          
+          let isValid = true;
+          
+          // Validation
+          if (!name) {
+            document.getElementById('nameError').classList.add('show');
+            isValid = false;
+          }
+          
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            document.getElementById('emailError').classList.add('show');
+            isValid = false;
+          }
+          
+          if (!type) {
+            document.getElementById('typeError').classList.add('show');
+            isValid = false;
+          }
+          
+          if (!project) {
+            document.getElementById('projectError').classList.add('show');
+            isValid = false;
+          }
+          
+          if (!message || message.length < 10) {
+            document.getElementById('messageError').classList.add('show');
+            isValid = false;
+          }
+          
+          if (isValid) {
+            // Désactiver le bouton pendant l'envoi
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Envoi en cours...';
+            
+            // Préparer les données pour l'envoi
+            const formData = new FormData();
+            formData.append('name', name);
+            formData.append('email', email);
+            formData.append('type', type);
+            formData.append('project', project);
+            formData.append('message', message);
+            
+            // Construire le message formaté pour l'email
+            const emailMessage = 
+              'Nom: ' + name + '\n' +
+              'Email: ' + email + '\n' +
+              'Type: ' + type + '\n' +
+              'Projet: ' + project + '\n\n' +
+              'Message:\n' + message;
+            
+            // Utiliser Formspree (gratuit, sans serveur requis)
+            fetch('https://formspree.io/f/mrbrrjao', {
+              method: 'POST',
+              headers: {
+                'Accept': 'application/json'
+              },
+              body: formData
+            })
+            .then(response => {
+              if (response.ok) {
+                return response.json();
+              } else {
+                return response.json().then(err => Promise.reject(err));
+              }
+            })
+            .then(data => {
+              // Afficher le message de succès
+              document.getElementById('formSuccess').classList.add('show');
+              contactForm.reset();
+              
+              // Masquer le message après 5 secondes
+              setTimeout(() => {
+                document.getElementById('formSuccess').classList.remove('show');
+              }, 5000);
+              
+              // Réactiver le bouton
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Envoyer le message';
+            })
+            .catch(error => {
+              console.error('Erreur:', error);
+              
+              // Afficher un message d'erreur
+              alert('Une erreur est survenue. Veuillez réessayer ou m\'envoyer un email directement à contact@b-graphik.fr');
+              
+              // Réactiver le bouton
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Envoyer le message';
+            });
+          } else {
+            // Scroll vers la première erreur
+            const firstError = document.querySelector('.form-error.show');
+            if (firstError) {
+              firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
